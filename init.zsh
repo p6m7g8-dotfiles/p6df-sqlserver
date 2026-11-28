@@ -22,6 +22,8 @@ p6df::modules::sqlserver::deps() {
 p6df::modules::sqlserver::external::brews() {
 
   p6df::core::homebrew::cmd::brew tap microsoft/mssql-release
+
+  p6df::core::homebrew::cmd::brew trust microsoft/mssql-release
   p6df::core::homebrew::cli::brew::install msodbcsql # XXX: fix prompt for EULA
   p6df::core::homebrew::cli::brew::install mssql-tools
 
